@@ -566,6 +566,8 @@ exts = [
   { name = "yaml", text = "" },
   { name = "yml", text = "" },
 
+  { name = "patch", text = "" },
+
   { name = "puml", text = "󰇞" },
 
   { name = "ahk", text = "󰑷" },
