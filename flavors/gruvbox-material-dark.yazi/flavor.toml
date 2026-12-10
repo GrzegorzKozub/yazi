@@ -306,6 +306,7 @@ dirs = [
   { name = ".devcontainer", text = "" },
   { name = ".dotnet", text = "" },
   { name = ".eclipse", text = "" },
+  { name = ".gemini", text = "" },
   { name = ".fx", text = "󰏆" }, # https://github.com/OfficeDev/microsoft-365-agents-toolkit
   { name = ".git", text = "" },
   { name = ".github", text = "󰊤" },
