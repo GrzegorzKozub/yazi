@@ -4,9 +4,7 @@ local function cwd()
   local c = cx.active.current.cwd
   local path = tostring(c.path)
   local text = c.spec.scheme == 'place' and path == '/' and 'This PC' or ya.readable_path(path)
-  return ui.Line {
-    ui.Span(ui.truncate(text, { max = 64, rtl = true })):style(th.mgr.cwd),
-  }
+  return ui.Line { ui.Span(ui.truncate(text, 64, 'start')):style(th.mgr.cwd) }
 end
 
 local function search_indicator(icon, text)
@@ -64,7 +62,13 @@ M.setup = function()
     Header:children_add(value, i, Header.LEFT)
   end
   Header:children_remove(1, Header.RIGHT)
-  local right = { selected, space, yanked }
+  local right = {
+    selected,
+    function()
+      return (#cx.active.selected > 0 and #cx.yanked > 0) and ' ' or ''
+    end,
+    yanked,
+  }
   for i, value in ipairs(right) do
     Header:children_add(value, i, Header.RIGHT)
   end
