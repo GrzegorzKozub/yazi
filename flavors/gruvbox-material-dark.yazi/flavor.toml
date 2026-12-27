@@ -646,22 +646,18 @@ conds = [
 
 [git]
 
-# unknown = { fg = "darkgray" }
-# clean = { fg = "darkgray" }
 ignored = { fg = "darkgray" }
-untracked = { fg = "yellow" }
-unstaged = { fg = "blue" }
-staged = { fg = "blue" }
-updated = { fg = "blue" }
+untracked = { fg = "red" }
+unstaged = { fg = "yellow" }
+staged = { fg = "green" }
+updated = { fg = "red" }
 added = { fg = "green" }
 deleted = { fg = "red" }
 
-# unknown_sign = "?"
-# clean_sign = "✔"
-ignored_sign = "!"
-untracked_sign = "*"
-unstaged_sign = "~"
-staged_sign = "~"
-updated_sign = "~"
-added_sign = "+"
-deleted_sign = "~"
+ignored_sign = "󰜺"
+untracked_sign = "󰐕"
+unstaged_sign = "󰜥"
+staged_sign = "󰄬"
+updated_sign = "×"
+added_sign = "󰄬"
+deleted_sign = "-"
