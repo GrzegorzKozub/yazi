@@ -11,10 +11,10 @@ local function setup(st)
       return raw_icon(self)
     end
     local icon = th.icon:match(self._file, { hovered = self._file.is_hovered })
-    if not icon or icon.text ~= '󰝰' then
+    if not icon or icon.text ~= '󰝰' then -- 󰝰 nf-md-folder_open
       return raw_icon(self)
     end
-    local empty = '󰷏'
+    local empty = '󰷏' -- 󰷏 nf-md-folder_open_outline
     if self._file.is_hovered then
       return empty .. ' '
     else

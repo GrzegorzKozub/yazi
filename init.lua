@@ -29,6 +29,10 @@ end
 
 require('git'):setup()
 
+-- my-entity.yazi
+
+require('my-entity'):setup()
+
 -- my-header.yazi
 
 require('my-header'):setup()

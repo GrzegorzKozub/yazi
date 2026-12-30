@@ -13,12 +13,12 @@ end
 
 local function search()
   local c = cx.active.current.cwd
-  return c.spec.is_view and search_indicator('', c.spec.domain) or ''
+  return c.spec.is_view and search_indicator('', c.spec.domain) or '' --  nf-seti-search
 end
 
 local function filter()
   local f = cx.active.current.files.filter
-  return f and search_indicator('', f) or ''
+  return f and search_indicator('', f) or '' --  nf-fa-filter
 end
 
 local function finder()
@@ -28,9 +28,9 @@ end
 
 local function count_badge(style, val)
   return ui.Line {
-    ui.Span(''):style(style):reverse(),
+    ui.Span(''):style(style):reverse(), --  nf-ple-left_half_circle_thick
     ui.Span(val):style(style),
-    ui.Span(''):style(style):reverse(),
+    ui.Span(''):style(style):reverse(), --  nf-ple-right_half_circle_thick
   }
 end
 

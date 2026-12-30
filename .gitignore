@@ -4,6 +4,7 @@ plugins/*
 
 !plugins/audio.yazi
 !plugins/diff.yazi
+!plugins/my-entity.yazi
 !plugins/my-header.yazi
 !plugins/my-icon.yazi
 !plugins/my-status.yazi
