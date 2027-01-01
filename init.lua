@@ -1,6 +1,7 @@
 -- core
 
 require('session'):setup { sync_yanked = true }
+require('zoxide'):setup { update_db = true }
 
 ps.sub('ind-app-title', function(args)
   local c = cx.active.current.cwd
